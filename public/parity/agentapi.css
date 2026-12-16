@@ -1,0 +1,8 @@
+/* parity:agentapi — 에이전트 상태 · 에이전트 API 안내 (기존 색 토큰만 씀) */
+.aa-agent{align-items:flex-start}
+.aa-meta{margin-top:var(--s1);display:flex;gap:var(--s1);flex-wrap:wrap;align-items:center}
+.aa-doc{margin:0;padding-left:1.3em;line-height:1.65;font-size:var(--t-sm)}
+.aa-doc li+li{margin-top:var(--s2)}
+.aa-api code,.aa-doc code,.note code,.fine code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surface2);border:1px solid var(--line);border-radius:var(--r-xs);padding:0 5px;overflow-wrap:anywhere}
+.aa-api .sub{white-space:normal;margin-top:2px}
+.aa-pre{margin:0;white-space:pre-wrap;word-break:break-word;font:12.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surface2);border-radius:var(--r-md);padding:var(--s3)}

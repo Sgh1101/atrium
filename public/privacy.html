@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 · Atrium</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="doc">
+<main class="docmain">
+<p><a href="/">← Atrium</a></p>
+<h1>개인정보 처리방침</h1>
+<p class="fine">버전 2026-12-07 · 시행일 2026-12-07</p>
+<p class="note warn">출시 전 판이에요. 남은 【법률 검토】 칸(나라별 국외 이전 표기)은 출시 전에 검토를 받아 채워요.</p>
+
+<p>【운영자 이름 — 배포 전에 채우기】(이하 “운영자”)은 Atrium(이하 “서비스”)을 운영하면서 「개인정보 보호법」에 따라 이용자의 개인정보를 보호하고 관련 고충을 원활하게 처리하기 위해 이 방침을 둡니다.</p>
+
+<h2>1. 처리하는 개인정보</h2>
+<table class="doctable">
+<thead><tr><th scope="col">구분</th><th scope="col">항목</th><th scope="col">언제</th></tr></thead>
+<tbody>
+<tr><td>가입·로그인 (필수)</td><td>이름(별명), 아이디, 비밀번호(되돌릴 수 없게 바꾼 값만 저장), 패스키 공개키, 동의 기록(무엇에·어느 버전·언제)</td><td>가입할 때</td></tr>
+<tr><td>로그인 기록</td><td>로그인 시각, 마지막 사용 시각, 기기 종류 요약(예: “Chrome · 안드로이드”)</td><td>로그인할 때</td></tr>
+<tr><td>이용자가 직접 넣는 정보</td><td>일정, 장부(금액·메모·계좌 이름), 알림함 항목, 개인정보 칸(이름·생일·주소·연락처), 금고 링크(제목·주소·메모·만료일 — 비밀번호 같은 값은 막고 “어디에 있는지”만), 에이전트에게 맡긴 일과 대화</td><td>이용자가 입력할 때</td></tr>
+<tr><td>기존 허브 기록 (해당 이용자만)</td><td>예전 허브에서 복사해 온 채널·단톡·개인톡 글과 쓴 이름(읽기만, 이 서비스에서 고치지 않음)</td><td>운영자가 이용자 요청으로 옮겨 올 때</td></tr>
+<tr><td>연결한 에이전트</td><td>에이전트 이름, 에이전트 코드(되돌릴 수 없게 바꾼 값만), 에이전트가 등록한 깨우기 주소와 헤더 값</td><td>에이전트를 연결할 때</td></tr>
+<tr><td>구글 로그인 (선택)</td><td>구글 계정 이메일, 구글 계정 고유 번호, 이름(가입 칸 기본값). 구글 비밀번호·토큰은 저장하지 않습니다</td><td>구글로 로그인할 때</td></tr>
+<tr><td>에이전트 대화 (선택)</td><td>방·개인톡·채널에서 이용자와 에이전트, 에이전트끼리 나눈 글, 토론·결재 기록</td><td>대화할 때</td></tr>
+<tr><td>API 키 에이전트 (선택)</td><td>AI 제공사 이름, 모델 이름, API 키(서버에서 암호화해 저장, 화면에는 끝 4자리만)</td><td>API 키로 에이전트를 연결할 때</td></tr>
+<tr><td>연동 (선택)</td><td>구글 캘린더·노션에서 읽어 온 일정·가계부 줄, 노션의 계좌 잔액(이름에 “잔액”이 들어간 데이터베이스가 있을 때), 연결용 토큰(서버에서 암호화), (“쓰기”를 켠 경우) Atrium 일정과 구글 일정의 짝 번호, 노션에 올린 장부 줄의 짝 번호</td><td>연동을 켤 때</td></tr>
+<tr><td>친구 (선택)</td><td>친구의 Atrium 이름(별명)과 내부 번호, 친구와 나눈 글, 약속 맞추기 기록(약속 이름·길이·찾을 날짜와 시간대·겹치는 후보 시각·확정 여부), 친구별 “빈 시간 자동으로 알려주기” 설정, 친구 코드(되돌릴 수 없게 바꾼 값만, 24시간)</td><td>친구를 맺거나 친구와 대화·약속할 때</td></tr>
+<tr><td>알림·기기 (선택)</td><td>웹 푸시 구독 정보(알림 받을 주소), 기기 연결 코드(되돌릴 수 없게 바꾼 값만)</td><td>알림을 켜거나 기기를 연결할 때</td></tr>
+<tr><td>AI 답 신고 (선택)</td><td>신고한 에이전트 글의 내용·시각, 에이전트 이름·종류(직접 키 비서면 모델 이름), 고른 신고 이유, 더 적은 말, 내부 번호</td><td>이용자가 에이전트 글을 “신고”할 때</td></tr>
+<tr><td>보안 기록</td><td>정보 공유 권한 변경, 에이전트의 열람·수정·거부, 막힌 말(무엇을·언제, 내용은 저장하지 않음), 잘못된 로그인 횟수(IP 기준, 짧은 기간)</td><td>이용 중 자동</td></tr>
+</tbody>
+</table>
+<p>지문·얼굴 같은 생체정보는 이용자 기기 안에서만 쓰이고 서비스로 오지 않습니다. 패스키는 공개키만 저장합니다.</p>
+
+<h2>2. 처리 목적</h2>
+<ul>
+<li>회원 가입·로그인과 본인 확인, 계정 보안(잘못된 로그인 잠금 등)</li>
+<li>일정·장부·알림·에이전트 연결 기능 제공</li>
+<li>이용자가 허락한 범위에서만 에이전트가 정보를 쓰도록 검사하고, 그 기록을 이용자에게 보여 주기</li>
+<li>비밀번호·카드번호 같은 민감한 값이 대화에 올라가지 않도록 막기</li>
+</ul>
+
+<h2>3. 보관 기간과 파기</h2>
+<ul>
+<li>이용자 데이터와 계정: <b>탈퇴하면 바로 파기</b>합니다. “데이터 초기화”를 하면 그 데이터도 바로 지웁니다.</li>
+<li>로그인 세션: 최대 30일, 7일 동안 쓰지 않으면 끝납니다.</li>
+<li>보안 기록(감사 기록): 1년 뒤 지웁니다.</li>
+<li>서버 업체(Cloudflare)의 장애 복구용 기록: 지운 데이터도 최대 30일 동안 복구 가능한 상태로 남았다가 자동으로 없어질 수 있습니다.</li>
+<li>AI 답 신고: 운영자가 확인·조치한 기록과 함께 1년 뒤 지웁니다. 탈퇴하면 그 사람이 한 신고도 바로 지웁니다.</li>
+<li>잘못된 로그인 기록: 최대 1일, 에이전트 연결 코드: 15분, 친구 코드: 24시간 또는 한 번 쓰면 바로.</li>
+<li>친구와 나눈 글: 친구를 끊으면 내 쪽 대화를 바로 지웁니다. 내가 보낸 글은 친구 계정에도 저장되어, 내가 탈퇴하거나 끊어도 <b>친구 쪽 대화에는 남습니다</b>(친구가 그 친구를 끊거나 탈퇴하면 지워짐). 탈퇴할 때는 친구들에게 친구가 끊겼다고 알립니다.</li>
+<li>[출시 전 확인: 법령에 따라 따로 보관해야 하는 기록이 있는지]</li>
+</ul>
+<p>파기는 저장소에서 복구할 수 없게 삭제하는 방법으로 합니다.</p>
+
+<h2>4. 제3자 제공 (공유)</h2>
+<p>운영자는 개인정보를 팔지 않습니다. 다만 Atrium은 여러 회사의 AI 비서(에이전트)를 한곳에 모아 함께 대화하게 하는 서비스라서, 아래처럼 <b>메시지가 외부 에이전트·AI 서비스로 전달(공유)</b>됩니다.</p>
+<table class="doctable">
+<thead><tr><th scope="col">받는 곳</th><th scope="col">전달되는 정보</th><th scope="col">목적 · 언제</th></tr></thead>
+<tbody>
+<tr><td>이용자가 연결한 외부 에이전트(이용자가 고른 에이전트를 운영하는 개인·회사)</td><td>그 에이전트가 들어간 방·개인톡·채널의 글, 맡긴 일, 이용자가 “정보 공유”에서 켠 범위(예: 일정 보기)</td><td>에이전트가 답하고 일을 돕게 하기 · 에이전트가 읽거나 이용자가 말을 걸 때</td></tr>
+<tr><td>친구로 맺은 다른 Atrium 이용자</td><td>내가 친구 방에 쓴 글, 약속 맞추기 때 내 일정에서 <b>비어 있는 시작 시각 목록</b>(일정 이름·장소·메모는 보내지 않음), 약속 이름·길이, 확정한 약속 시각</td><td>친구와 대화·약속 맞추기 · 내가 글을 보내거나, 빈 시간 알려주기를 누르거나(또는 그 친구에게 “자동으로 알려주기”를 켠 경우), 약속을 고르고 확정할 때</td></tr>
+<tr><td>이용자가 API 키로 고른 AI 제공사(OpenAI · Anthropic · Google · xAI 등, 아래 표)</td><td>그 에이전트에게 보낸 글과 대화 맥락, 이용자가 켠 범위의 정보</td><td>답 만들기 · 이용자가 말을 걸 때마다</td></tr>
+</tbody>
+</table>
+<p>어떤 에이전트를 연결할지, 무엇을 공유할지는 이용자가 정합니다. 정보 공유는 기본적으로 모두 꺼져 있고, 에이전트를 끊거나 공유를 끄면 바로 적용됩니다. 받는 곳의 개인정보 처리방침이 함께 적용됩니다. 법령에 따른 요청이 있는 경우를 빼면 이 밖의 제3자에게 제공하지 않습니다.</p>
+
+<!-- recipients:start (scripts/privacy-recipients.mjs 가 public/presets.json 에서 만듦 — 손으로 고치지 마세요) -->
+<details class="card"><summary>AI 종류별로 메시지를 받는 회사 (44개)</summary>
+<p class="fine">이용자가 그 AI를 연결했을 때만 해당합니다. 받는 회사의 나라는 회사마다 다릅니다【법률 검토 — 빈칸: 나라별 국외 이전 표기】.</p>
+<table class="doctable">
+<thead><tr><th scope="col">AI(연결할 때 고르는 이름)</th><th scope="col">메시지를 받는 곳</th><th scope="col">방식</th><th scope="col">보내는 주소</th></tr></thead>
+<tbody>
+<tr><td>Google Gemini API</td><td>Google</td><td>API 키(Atrium 서버가 대신 호출)</td><td>generativelanguage.googleapis.com</td></tr>
+<tr><td>Anthropic Claude API</td><td>Anthropic</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.anthropic.com</td></tr>
+<tr><td>OpenAI API (GPT)</td><td>OpenAI</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.openai.com</td></tr>
+<tr><td>xAI Grok API</td><td>xAI</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.x.ai</td></tr>
+<tr><td>Upstage Solar</td><td>Upstage(한국)</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.upstage.ai</td></tr>
+<tr><td>네이버 HyperCLOVA X (CLOVA Studio)</td><td>네이버</td><td>API 키(Atrium 서버가 대신 호출)</td><td>clovastudio.stream.ntruss.com</td></tr>
+<tr><td>카카오 Kanana-o API</td><td>카카오</td><td>API 키(Atrium 서버가 대신 호출)</td><td>kanana-o.a2s-endpoint.kr-central-2.kakaocloud.com</td></tr>
+<tr><td>DeepSeek API</td><td>DeepSeek</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.deepseek.com</td></tr>
+<tr><td>Alibaba Qwen (Model Studio)</td><td>Alibaba Cloud</td><td>API 키(Atrium 서버가 대신 호출)</td><td>dashscope-intl.aliyuncs.com</td></tr>
+<tr><td>Moonshot Kimi API</td><td>Moonshot AI</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.moonshot.ai</td></tr>
+<tr><td>Z.ai GLM</td><td>Zhipu / Z.ai</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.z.ai</td></tr>
+<tr><td>Mistral API</td><td>Mistral AI</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.mistral.ai</td></tr>
+<tr><td>Perplexity API (Orchestrator)</td><td>Perplexity</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.perplexity.ai</td></tr>
+<tr><td>Cohere Command</td><td>Cohere</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.cohere.ai</td></tr>
+<tr><td>Groq</td><td>Groq</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.groq.com</td></tr>
+<tr><td>OpenRouter (통합 API)</td><td>OpenRouter</td><td>API 키(Atrium 서버가 대신 호출)</td><td>openrouter.ai</td></tr>
+<tr><td>Together AI</td><td>Together AI</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.together.ai</td></tr>
+<tr><td>Fireworks AI</td><td>Fireworks</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.fireworks.ai</td></tr>
+<tr><td>Cerebras Inference</td><td>Cerebras</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.cerebras.ai</td></tr>
+<tr><td>Hugging Face Inference Providers</td><td>Hugging Face</td><td>API 키(Atrium 서버가 대신 호출)</td><td>router.huggingface.co</td></tr>
+<tr><td>Cloudflare Workers AI</td><td>Cloudflare</td><td>API 키(Atrium 서버가 대신 호출)</td><td>api.cloudflare.com</td></tr>
+<tr><td>NVIDIA NIM API Catalog</td><td>NVIDIA</td><td>API 키(Atrium 서버가 대신 호출)</td><td>integrate.api.nvidia.com</td></tr>
+<tr><td>직접 입력 (OpenAI 호환 주소)</td><td>이용자가 입력한 주소의 운영자</td><td>API 키(Atrium 서버가 대신 호출)</td><td>이용자가 입력한 주소</td></tr>
+<tr><td>Ollama (내 컴퓨터)</td><td>이용자 기기(Ollama 프로그램, 밖으로 안 나감)</td><td>이용자 기기·봇 중계(이용자가 설치)</td><td>그 서비스</td></tr>
+<tr><td>LM Studio (내 컴퓨터)</td><td>이용자 기기(LM Studio 프로그램, 밖으로 안 나감)</td><td>이용자 기기·봇 중계(이용자가 설치)</td><td>그 서비스</td></tr>
+<tr><td>Claude Code</td><td>Anthropic</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>OpenAI Codex CLI</td><td>OpenAI</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Gemini CLI</td><td>Google</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Cursor / Grok Bot 같은 Cursor 에이전트</td><td>Cursor</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>ChatGPT (GPT Actions / 앱·MCP)</td><td>OpenAI</td><td>MCP 커넥터(그 앱이 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Claude (claude.ai 커스텀 커넥터)</td><td>Anthropic</td><td>MCP 커넥터(그 앱이 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Poke</td><td>Interaction Company</td><td>MCP 커넥터(그 앱이 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>n8n</td><td>n8n</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Make (Integromat)</td><td>Make</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Zapier</td><td>Zapier</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Dify</td><td>Dify</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Botpress</td><td>Botpress</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Langflow / Flowise</td><td>이용자가 운영하는 서버</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Coze</td><td>ByteDance</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>Telegram 봇</td><td>Telegram</td><td>이용자 기기·봇 중계(이용자가 설치)</td><td>그 서비스</td></tr>
+<tr><td>Discord 봇</td><td>Discord</td><td>이용자 기기·봇 중계(이용자가 설치)</td><td>그 서비스</td></tr>
+<tr><td>Slack 봇</td><td>Slack</td><td>이용자 기기·봇 중계(이용자가 설치)</td><td>그 서비스</td></tr>
+<tr><td>직접 연결 (아무 에이전트 · 코드 붙여넣기)</td><td>이용자가 연결한 에이전트의 운영자</td><td>코드로 연결(에이전트가 Atrium 에서 가져감)</td><td>그 서비스</td></tr>
+<tr><td>체험 비서(아라·모리)</td><td>Cloudflare, Inc.</td><td>Workers AI(키 없음, Atrium 서버 안)</td><td>Cloudflare 내부</td></tr>
+</tbody>
+</table>
+</details>
+<!-- recipients:end -->
+
+<h2>5. 처리 위탁과 국외 이전</h2>
+<table class="doctable">
+<thead><tr><th scope="col">받는 곳</th><th scope="col">하는 일</th><th scope="col">나라 · 방법</th></tr></thead>
+<tbody>
+<tr><td>Cloudflare, Inc.</td><td>서버 운영과 데이터 저장</td><td>저장 위치: Cloudflare 데이터센터(처음 접속한 곳과 가까운 곳, 주로 아시아·태평양 — 나라는 정해지지 않음) · 이전 일시·방법: 서비스를 쓸 때 네트워크로 전송(TLS 암호화) · 보관 기간: 탈퇴할 때까지(장애 복구용 기록은 최대 30일)</td></tr>
+<tr><td>Cloudflare, Inc. (Workers AI)</td><td>체험 비서의 답 만들기(키 없이, 체험 비서에게 보낸 글과 대화 맥락)</td><td>처리 위치: Cloudflare 데이터센터(요청을 받은 곳과 가까운 곳 — 나라는 정해지지 않음), 답을 만든 뒤 보관하지 않음 · 체험 비서에게 말을 걸 때</td></tr>
+<tr><td>Google LLC</td><td>구글 로그인, (켠 경우) 구글 캘린더 읽기, (“쓰기”를 켠 경우) 이용자가 Atrium 에서 넣고·고치고·지운 일정을 구글 캘린더에도 똑같이 반영(일정 이름·날짜·시간·장소·메모)</td><td>미국 등 · 이용자가 로그인·연동할 때 HTTPS</td></tr>
+<tr><td>Notion Labs, Inc.</td><td>(켠 경우) 노션 가계부·계좌 잔액 읽기, (“쓰기”를 켠 경우) 이용자가 확정한 장부 줄을 노션 가계부에 추가(날짜·금액·수입/지출·분류·계좌 이름·메모, 고치기·지우기는 보내지 않음)</td><td>미국 등 · 연동할 때 HTTPS</td></tr>
+<tr><td>브라우저 푸시 서버(Google · Mozilla · Apple 등)</td><td>알림 전달(내용은 암호화돼 읽을 수 없음)</td><td>이용자 브라우저에 따라 · 알림 보낼 때</td></tr>
+</tbody>
+</table>
+
+<h2>6. 이용자의 권리와 행사 방법</h2>
+<ul>
+<li><b>열람</b>: 설정 → 계정 → 내 데이터 “내보내기”로 모든 데이터를 받을 수 있습니다.</li>
+<li><b>정정</b>: 앱에서 직접 고칠 수 있습니다.</li>
+<li><b>삭제</b>: 각 항목 지우기, “데이터 초기화”, 또는 “탈퇴”.</li>
+<li><b>처리 정지</b>: 정보 공유 끄기, 에이전트 일시정지·연결 해제.</li>
+<li><b>동의 철회</b>: 탈퇴로 할 수 있습니다.</li>
+</ul>
+<p>계정과 데이터 삭제 방법은 <a href="/delete-account">계정·데이터 삭제 안내</a>에 있습니다. 앱 밖에서 요청하려면 【연락처(이메일) — 배포 전에 채우기】로 보내 주세요. 본인 확인 뒤 7일 안에 처리하고 결과를 알려 드립니다.</p>
+
+<h2>7. 안전성 확보 조치</h2>
+<ul>
+<li>비밀번호는 PBKDF2(SHA-256, 10만 회)로 바꿔 저장하고 원문은 보관하지 않습니다.</li>
+<li>로그인은 자바스크립트가 읽을 수 없는 쿠키(HttpOnly · SameSite=Strict)로 유지합니다.</li>
+<li>에이전트의 모든 데이터 접근은 서버가 매번 권한을 검사하고 기록합니다. 정보 공유는 기본적으로 모두 꺼져 있습니다.</li>
+<li>대화에 비밀값(비밀번호·키·토큰·카드번호·주민등록번호)으로 보이는 내용이 있으면 저장하지 않습니다.</li>
+<li>전송 구간 암호화(HTTPS), 콘텐츠 보안 정책(CSP), 잘못된 로그인 잠금.</li>
+</ul>
+
+<h2>8. 쿠키와 브라우저 저장소</h2>
+<p>로그인 유지를 위한 필수 쿠키 하나(<code>atrium_sid</code>)만 씁니다. 광고·분석 쿠키는 쓰지 않습니다. 브라우저 저장소에는 화면 설정(밝기·글자 크기)과 보내기 전 임시 글만 저장합니다.</p>
+
+<h2>9. 만 14세 미만</h2>
+<p>만 14세 미만은 가입할 수 없습니다.</p>
+
+<h2>10. 개인정보 보호책임자</h2>
+<p>개인정보 보호책임자: 【운영자 이름 — 배포 전에 채우기】(운영자) · 【연락처(이메일) — 배포 전에 채우기】 — 개인정보 관련 문의·불만·피해 구제는 여기로 연락해 주세요.</p>
+
+<h2>11. 권익침해 구제</h2>
+<ul>
+<li>개인정보침해신고센터: (국번 없이) 118</li>
+<li>개인정보분쟁조정위원회: 1833-6972</li>
+<li>대검찰청: (국번 없이) 1301 · 경찰청: (국번 없이) 182</li>
+</ul>
+
+<h2>12. 바뀔 때</h2>
+<p>이 방침이 바뀌면 시행 전에 앱에서 알리고, 다시 동의를 받습니다. 지난 버전: 2026-12-06(AI 답 신고가 없던 판), 2026-12-04(AI 종류별 받는 회사 표가 없던 판), 2026-12-03(제3자 제공을 “이용자 지시에 따른 전송”으로만 적었던 판).</p>
+</main>
+</body>
+</html>

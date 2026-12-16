@@ -1,0 +1,25 @@
+{
+  "name": "atrium",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Atrium — AI 에이전트 · 일정 · 가계부 · 알림을 한곳에서 (로컬 MVP, 가짜 데이터)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787 --local --persist-to .wrangler/state",
+    "test": "node scripts/privacy-recipients.mjs --check && node --test test/unit.test.mjs test/privacy-tables.test.mjs test/retention.test.mjs && node test/api.test.mjs && node test/parity.run.mjs",
+    "test:unit": "node --test test/unit.test.mjs",
+    "test:api": "node test/api.test.mjs",
+    "test:ui": "node test/ui.test.mjs && node test/ui-parity-smoke.mjs",
+    "review": "node scripts/review.mjs",
+    "test:parity": "node test/parity.run.mjs",
+    "demo:build": "node demo/build.mjs",
+    "demo:record": "node demo/record.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "wrangler": "4.166.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

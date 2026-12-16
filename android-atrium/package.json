@@ -1,0 +1,19 @@
+{
+  "name": "atrium-android",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "아트리움 안드로이드 껍데기(Capacitor 7 웹뷰). 웹 주소를 띄운다.",
+  "scripts": {
+    "configure": "node scripts/configure.mjs",
+    "sync": "node scripts/configure.mjs && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.10",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.6.10"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.10"
+  }
+}

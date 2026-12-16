@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+*.log
+test-results/
+screenshots/
+*.apk
+*.aab
+*.keystore
+*.jks
+.env.*
+local.properties
+*.hub-export.json
+demo/dist/
+.vercel/

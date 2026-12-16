@@ -1,0 +1,2 @@
+{ "name": "Atrium", "short_name": "Atrium", "description": "여러 회사의 AI 비서를 한 방에 모아 같이 대화·토론하며 나를 돕게 하는 허브", "start_url": "/", "display": "standalone", "background_color": "#f5f5f9", "theme_color": "#5356e6", "lang": "ko",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

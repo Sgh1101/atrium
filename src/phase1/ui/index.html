@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>아트리움 · 에이전트</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>에이전트</h1>
+    <button id="logout" class="ghost" hidden>나가기</button>
+  </header>
+
+  <main id="main">
+    <section id="login" class="panel" hidden>
+      <h2>들어가기</h2>
+      <form id="login-form">
+        <label for="owner-code">확인 코드</label>
+        <input id="owner-code" type="password" autocomplete="current-password" required minlength="8">
+        <p class="hint">앱에서는 패스키로 들어가요. 이 화면은 로컬 확인용이에요.</p>
+        <button type="submit">들어가기</button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="list-view" hidden>
+      <div class="row-between">
+        <p id="count" class="muted"></p>
+        <button id="add-open">에이전트 추가</button>
+      </div>
+      <ul id="agents" class="cards" aria-label="에이전트 목록"></ul>
+      <p id="empty" class="empty" hidden>연결된 에이전트가 없어요. 오른쪽 위 "에이전트 추가"로 연결해 주세요.</p>
+    </section>
+
+    <section id="add-view" class="panel" hidden>
+      <h2>에이전트 추가</h2>
+      <form id="add-form">
+        <label for="add-name">이름</label>
+        <input id="add-name" maxlength="40" required>
+
+        <fieldset>
+          <legend>연결 방식</legend>
+          <label class="radio"><input type="radio" name="kind" value="code" checked> 입장 코드</label>
+          <label class="radio"><input type="radio" name="kind" value="webhook"> 웹훅</label>
+          <label class="radio"><input type="radio" name="kind" value="api"> API 키</label>
+        </fieldset>
+
+        <div data-kind="webhook" hidden>
+          <label for="add-hook-url">웹훅 주소 (https)</label>
+          <input id="add-hook-url" type="url" placeholder="https://">
+          <label for="add-hook-header">헤더 이름</label>
+          <input id="add-hook-header" value="Authorization">
+          <label for="add-hook-secret">헤더 값 (선택)</label>
+          <input id="add-hook-secret" type="password" autocomplete="off">
+        </div>
+
+        <div data-kind="api" hidden>
+          <label for="add-preset">서비스</label>
+          <select id="add-preset"></select>
+          <label for="add-base">주소</label>
+          <input id="add-base" type="url" placeholder="https://">
+          <label for="add-model">모델 이름</label>
+          <input id="add-model" placeholder="예: gpt-4o-mini, grok-2">
+          <label for="add-key">API 키</label>
+          <input id="add-key" type="password" autocomplete="off">
+          <p class="hint">키는 서버에만 암호화해서 두고, 다시 보여 주지 않아요.</p>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="ghost" id="add-cancel">취소</button>
+          <button type="submit" id="add-submit">연결</button>
+        </div>
+        <p id="add-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="code-view" class="panel" hidden>
+      <h2>입장 코드</h2>
+      <p>이 코드는 지금 한 번만 보여요. 에이전트에게 전달한 뒤 이 화면을 닫아 주세요.</p>
+      <div class="code-box"><code id="code-value"></code></div>
+      <div class="actions">
+        <button type="button" class="ghost" id="code-copy">복사</button>
+        <button type="button" id="code-done">확인</button>
+      </div>
+    </section>
+
+    <section id="detail-view" hidden>
+      <button class="ghost back" id="detail-back">목록</button>
+      <div class="panel">
+        <div class="row-between">
+          <div>
+            <h2 id="d-name"></h2>
+            <p id="d-meta" class="muted"></p>
+          </div>
+          <div class="switch-row">
+            <span id="d-power-label">전원</span>
+            <button id="d-power" class="switch" role="switch" aria-labelledby="d-power-label"></button>
+          </div>
+        </div>
+        <p id="d-note" class="note" hidden></p>
+      </div>
+
+      <div class="panel">
+        <h3>권한</h3>
+        <p class="hint">바꾸면 바로 저장되고 다음 요청부터 적용돼요.</p>
+        <ul id="d-scopes" class="scopes"></ul>
+      </div>
+
+      <div class="panel" id="d-chat-panel">
+        <h3>대화</h3>
+        <ol id="d-chat" class="chat" aria-live="polite"></ol>
+        <form id="d-chat-form" class="inline">
+          <label for="d-chat-text" class="sr">메시지</label>
+          <input id="d-chat-text" maxlength="2000" placeholder="메시지" autocomplete="off">
+          <button type="submit">보내기</button>
+        </form>
+        <p id="d-chat-error" class="error" role="alert"></p>
+      </div>
+
+      <div class="panel" id="d-hook-panel" hidden>
+        <h3>웹훅</h3>
+        <p id="d-hook-info" class="muted"></p>
+        <form id="d-hook-form">
+          <label for="d-hook-url">주소 (https)</label>
+          <input id="d-hook-url" type="url">
+          <label for="d-hook-header">헤더 이름</label>
+          <input id="d-hook-header">
+          <label for="d-hook-secret">헤더 값 (바꿀 때만)</label>
+          <input id="d-hook-secret" type="password" autocomplete="off">
+          <div class="actions">
+            <button type="button" class="ghost" id="d-hook-test">깨우기 시험</button>
+            <button type="submit">저장</button>
+          </div>
+        </form>
+        <p id="d-hook-error" class="error" role="alert"></p>
+      </div>
+
+      <div class="panel" id="d-api-panel" hidden>
+        <h3>API</h3>
+        <p id="d-api-info" class="muted"></p>
+        <form id="d-api-form">
+          <label for="d-api-model">모델 이름</label>
+          <input id="d-api-model">
+          <label for="d-api-key">새 API 키 (바꿀 때만)</label>
+          <input id="d-api-key" type="password" autocomplete="off">
+          <div class="actions"><button type="submit">시험 후 저장</button></div>
+        </form>
+        <p id="d-api-error" class="error" role="alert"></p>
+      </div>
+
+      <div class="panel danger">
+        <h3>연결 관리</h3>
+        <div class="actions left">
+          <button type="button" class="ghost" id="d-pause">일시정지</button>
+          <button type="button" class="ghost" id="d-rotate">입장 코드 바꾸기</button>
+          <button type="button" class="warn" id="d-revoke">연결 끊기</button>
+        </div>
+        <p id="d-manage-error" class="error" role="alert"></p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

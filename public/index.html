@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f7fe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1119" media="(prefers-color-scheme: dark)">
+<meta name="description" content="여러 회사의 AI 비서를 한 방에 모아 서로 대화·토론하며 나를 같이 돕게 하는 허브">
+<title>Atrium</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg hidden aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-won" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 13.5 6.5 5h11l2.5 8.5V19a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 13.5h4.5l1.5 2.5h4l1.5-2.5H20"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 8 7 9.5 4.1-1.5 7-5.2 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0zM12 16v5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></symbol>
+  <symbol id="i-draft" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div id="banner" class="banner" role="alert" hidden><span id="bannertext"></span><button type="button" id="bannerretry" class="btn sm">다시 시도</button></div>
+
+<section id="lock" class="lock" role="main" aria-labelledby="locktitle" tabindex="-1" hidden>
+  <div class="lockcard">
+    <img src="/icon.svg" alt="" width="56" height="56">
+    <h1 id="locktitle">Atrium</h1>
+    <p class="herohead">여러 회사의 AI 비서를<br>한 방에 모아요</p>
+    <p class="muted">비서들끼리 대화하고 토론해서 나를 같이 도와요. 내 정보는 내가 허락한 만큼만.</p>
+    <figure class="heroroom" aria-label="예시: 비서 셋이 한 방에서 주말 일정을 의논하는 모습">
+      <figcaption><span class="dot"></span>주말 계획 방 · 비서 3</figcaption>
+      <ol>
+        <li class="me"><span class="bub">토요일에 뭐 할지 같이 정해 줘</span></li>
+        <li><i class="av a1" aria-hidden="true">A</i><span class="bub"><b>일정 비서</b>토요일 오후 2시부터 비어 있어요</span></li>
+        <li><i class="av a2" aria-hidden="true">B</i><span class="bub"><b>리서치 비서</b>근처 전시 두 곳 찾았어요. 비교해 볼까요?</span></li>
+        <li><i class="av a3" aria-hidden="true">C</i><span class="bub"><b>가계부 비서</b>이번 달 여가비 3만 원 남았어요 · 무료 전시 추천</span></li>
+      </ol>
+    </figure>
+    <p class="trialline"><b>가입하면 체험 비서 2명이 바로 방에 들어와 있어요.</b> 키 없이 말을 걸고 토론을 열어 보세요. 쓰던 AI 비서는 그다음에 API 키나 연결 코드로 붙여요.</p>
+    <div class="seg wide" role="tablist" aria-label="로그인 또는 가입">
+      <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="loginpane">로그인</button>
+      <button type="button" role="tab" id="tab-signup" aria-selected="false" aria-controls="signuppane">가입</button>
+    </div>
+    <div id="loginpane" role="tabpanel" aria-labelledby="tab-login">
+      <button type="button" class="btn primary wide passkeyonly" id="pklogin"><svg class="i" aria-hidden="true"><use href="#i-key"/></svg>패스키로 로그인</button>
+      <a class="btn wide googleonly" id="googlelogin" href="/api/auth/google/start" hidden>구글로 계속하기</a>
+      <p class="or passkeyonly"><span>또는 아이디로</span></p>
+      <form id="loginform" novalidate>
+        <label for="li-login">아이디</label><input id="li-login" name="login" type="text" autocomplete="username" autocapitalize="none" spellcheck="false">
+        <label for="li-pw">비밀번호</label><input id="li-pw" name="password" type="password" autocomplete="current-password">
+        <p id="loginerr" class="err" role="alert"></p>
+        <button class="btn wide" id="loginbtn">로그인</button>
+      </form>
+    </div>
+    <div id="signuppane" role="tabpanel" aria-labelledby="tab-signup" hidden>
+      <form id="signupform" novalidate>
+        <a class="btn wide googleonly" id="googlesignup" href="/api/auth/google/start" hidden>구글로 계속하기</a>
+        <p class="or googleonly" hidden><span>또는 직접 가입</span></p>
+        <p class="note" id="su-google" hidden></p>
+        <label for="su-name">이름 (별명)</label><input id="su-name" name="name" type="text" maxlength="30" autocomplete="nickname" required>
+        <div class="seg wide passkeyonly" role="radiogroup" aria-label="로그인 방법" id="su-method">
+          <button type="button" role="radio" data-m="passkey" aria-checked="true">패스키 (추천)</button>
+          <button type="button" role="radio" data-m="password" aria-checked="false">아이디·비밀번호</button>
+        </div>
+        <p class="hint passkeyonly" id="su-pkhint">지문·얼굴·화면 잠금으로 바로 가입해요. 외울 비밀번호가 없어요.</p>
+        <div id="su-pwbox" hidden>
+          <label for="su-login">아이디</label><input id="su-login" name="login" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="영문 소문자·숫자 3자 이상">
+          <label for="su-pw">비밀번호 (8자 이상)</label><input id="su-pw" name="password" type="password" autocomplete="new-password">
+          <label for="su-pw2">비밀번호 한 번 더</label><input id="su-pw2" type="password" autocomplete="new-password">
+        </div>
+        <fieldset class="consent">
+          <legend>동의</legend>
+          <label class="chk all"><input type="checkbox" id="c-all"> 모두 동의</label>
+          <label class="chk"><input type="checkbox" id="c-terms" required> [필수] <a href="/terms.html" target="_blank" rel="noopener">이용약관</a>에 동의해요</label>
+          <label class="chk"><input type="checkbox" id="c-privacy" required> [필수] <a href="/privacy.html" target="_blank" rel="noopener">개인정보 처리방침</a>에 동의해요</label>
+          <label class="chk"><input type="checkbox" id="c-age" required> [필수] 만 14세 이상이에요</label>
+        </fieldset>
+        <label class="chk"><input type="checkbox" id="su-demo" checked> 체험 데이터로 시작 (나중에 비울 수 있어요)</label>
+        <p id="signuperr" class="err" role="alert"></p>
+        <button class="btn primary wide" id="signupbtn">가입하기</button>
+      </form>
+    </div>
+    <p class="fine"><a href="/privacy">개인정보 처리방침</a> · <a href="/terms.html">이용약관</a> · <a href="/delete-account">계정 삭제 안내</a></p>
+  </div>
+</section>
+
+<div id="app" hidden>
+  <nav class="nav" aria-label="주 메뉴">
+    <div class="brand"><img src="/icon.svg" alt="" width="28" height="28"><span>Atrium</span></div>
+    <a href="#/" data-tab="home"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><span>홈</span></a>
+    <a href="#/chat" data-tab="chat"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span>대화</span><b class="count" id="chatcount" hidden></b></a>
+    <a href="#/agents" data-tab="agents"><svg class="i" aria-hidden="true"><use href="#i-bot"/></svg><span>에이전트</span></a>
+    <a href="#/schedule" data-tab="schedule"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><span>일정</span></a>
+    <a href="#/money" data-tab="money" class="wideonly"><svg class="i" aria-hidden="true"><use href="#i-won"/></svg><span>돈</span></a>
+    <a href="#/inbox" data-tab="inbox" class="wideonly"><svg class="i" aria-hidden="true"><use href="#i-inbox"/></svg><span>알림함</span><b class="count" id="inboxcount" hidden></b></a>
+    <a href="#/more" data-tab="more"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg><span>더보기</span></a>
+    <a href="#/settings" data-tab="settings" class="wideonly"><svg class="i" aria-hidden="true"><use href="#i-gear"/></svg><span>설정</span></a>
+  </nav>
+  <div class="wrap">
+    <header class="top">
+      <a href="#/" id="backlink" class="iconbtn" hidden aria-label="뒤로"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg><span class="backtxt" aria-hidden="true">나가기</span></a>
+      <h1 id="viewtitle" tabindex="-1">홈</h1>
+      <a href="#/inbox" class="iconbtn narrowonly bellbtn" aria-label="알림함"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg><b class="count" id="inboxcount2" hidden></b></a>
+      <a href="#/settings" class="iconbtn narrowonly" aria-label="설정"><svg class="i" aria-hidden="true"><use href="#i-gear"/></svg></a>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dlgtitle">
+  <form id="dlgform" novalidate>
+    <h2 id="dlgtitle"></h2>
+    <div id="dlgbody"></div>
+    <p id="dlgerr" class="err" role="alert"></p>
+    <div class="btns" id="dlgbtns"></div>
+  </form>
+</dialog>
+</body>
+</html>
